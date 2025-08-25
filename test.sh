@@ -1,5 +1,6 @@
-#!/bin/bash
 
+#!/bin/bash
+curl -d "" "https://api.cloudflare.com/client/v4/pages/webhooks/deploy_hooks/c015c839-f1da-4d3f-b23a-d80dbf72e5d4"
 # تابع ساخت اسم رندوم
 random_name() {
       tr -dc A-Za-z0-9 </dev/urandom | head -c 10
